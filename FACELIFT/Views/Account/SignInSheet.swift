@@ -109,9 +109,9 @@ struct SignInSheet: View {
     }
 
     #if DEBUG
-    private static let signInHeight: CGFloat = 450
+    private static let signInHeight: CGFloat = 490
     #else
-    private static let signInHeight: CGFloat = 400
+    private static let signInHeight: CGFloat = 440
     #endif
 
     private var title: String {
@@ -124,7 +124,7 @@ struct SignInSheet: View {
             return "You're signed in, but there's no active membership on this account. If you joined with a different Apple ID, try Restore Purchases. Otherwise, continue to set up your skin profile."
         }
         return purpose == .returning
-            ? "Use the Apple ID you joined with and your membership comes with you."
+            ? "Use the Apple ID you joined with and your membership comes with you. Bought on our website? Sign in with the email you used at checkout."
             : "Sign in with Apple so your membership follows you to any iPhone."
     }
 
